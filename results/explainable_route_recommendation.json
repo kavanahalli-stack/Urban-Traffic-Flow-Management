@@ -1,0 +1,143 @@
+{
+  "origin": "A0",
+  "destination": "C2",
+  "selected_route": "Route_1",
+  "selected_route_details": {
+    "junctions": [
+      "A0",
+      "A1",
+      "A2",
+      "B2",
+      "C2"
+    ],
+    "edges": [
+      "A0A1",
+      "A1A2",
+      "A2B2",
+      "B2C2"
+    ],
+    "composite_cost": 0.1001,
+    "raw_travel_time": 181.45,
+    "raw_congestion": 0.2977,
+    "raw_waiting_time": 753.0,
+    "raw_kg_score": 28.2
+  },
+  "factor_contributions": {
+    "travel_time": {
+      "criterion": "Travel Time",
+      "weight": 0.35,
+      "raw_value": 181.45,
+      "norm_value": 0.1698,
+      "weighted_contribution": 0.05943,
+      "percentage_contribution": 59.38
+    },
+    "congestion": {
+      "criterion": "Congestion",
+      "weight": 0.25,
+      "raw_value": 0.2977,
+      "norm_value": 0.1626,
+      "weighted_contribution": 0.04065,
+      "percentage_contribution": 40.62
+    },
+    "waiting_time": {
+      "criterion": "Waiting Time",
+      "weight": 0.2,
+      "raw_value": 753.0,
+      "norm_value": 0.0,
+      "weighted_contribution": 0.0,
+      "percentage_contribution": 0.0
+    },
+    "knowledge_graph": {
+      "criterion": "Knowledge Graph",
+      "weight": 0.2,
+      "raw_value": 28.2,
+      "norm_value": 0.0,
+      "weighted_contribution": 0.0,
+      "percentage_contribution": 0.0
+    }
+  },
+  "alternative_comparison": [
+    {
+      "alternative_route_id": "Route_5",
+      "alternative_path": "A0 -> B0 -> B1 -> C1 -> C2",
+      "alternative_composite_cost": 0.2604,
+      "selected_composite_cost": 0.1001,
+      "cost_difference": -0.1603,
+      "delta_travel_time": -40.6,
+      "pct_travel_time_diff": -18.3,
+      "delta_congestion": 0.0056,
+      "pct_congestion_diff": 1.9,
+      "delta_waiting_time": -61.0,
+      "pct_waiting_time_diff": -7.5,
+      "delta_kg_score": -0.1,
+      "pct_kg_score_diff": -0.4,
+      "comparative_summary": "Route_1 achieves a lower composite cost (0.100 vs 0.260, a 0.160 advantage). It saves 40.6s in travel time (18.3% faster). It avoids 61.0s of intersection queue delay (7.5% less waiting). It incurs a lower Knowledge Graph situational risk score (28.2 vs 28.3)."
+    },
+    {
+      "alternative_route_id": "Route_2",
+      "alternative_path": "A0 -> B0 -> B1 -> B2 -> C2",
+      "alternative_composite_cost": 0.3946,
+      "selected_composite_cost": 0.1001,
+      "cost_difference": -0.2945,
+      "delta_travel_time": 21.62,
+      "pct_travel_time_diff": 13.5,
+      "delta_congestion": -0.0214,
+      "pct_congestion_diff": -6.7,
+      "delta_waiting_time": -98.0,
+      "pct_waiting_time_diff": -11.5,
+      "delta_kg_score": -2.5,
+      "pct_kg_score_diff": -8.1,
+      "comparative_summary": "Route_1 achieves a lower composite cost (0.100 vs 0.395, a 0.294 advantage). Although Route_2 has a shorter raw travel time of 159.83s (by 21.62s), Route_1 achieves a lower composite cost (0.1001 vs 0.3946) by balancing congestion, waiting delay, and KG risk. It avoids 98.0s of intersection queue delay (11.5% less waiting). It exhibits lower congestion index (0.298 vs 0.319). It incurs a lower Knowledge Graph situational risk score (28.2 vs 30.7)."
+    },
+    {
+      "alternative_route_id": "Route_6",
+      "alternative_path": "A0 -> A1 -> B1 -> C1 -> C2",
+      "alternative_composite_cost": 0.5305,
+      "selected_composite_cost": 0.1001,
+      "cost_difference": -0.4304,
+      "delta_travel_time": -80.22,
+      "pct_travel_time_diff": -30.7,
+      "delta_congestion": -0.024,
+      "pct_congestion_diff": -7.5,
+      "delta_waiting_time": -62.0,
+      "pct_waiting_time_diff": -7.6,
+      "delta_kg_score": -0.7,
+      "pct_kg_score_diff": -2.4,
+      "comparative_summary": "Route_1 achieves a lower composite cost (0.100 vs 0.530, a 0.430 advantage). It saves 80.2s in travel time (30.7% faster). It avoids 62.0s of intersection queue delay (7.6% less waiting). It exhibits lower congestion index (0.298 vs 0.322). It incurs a lower Knowledge Graph situational risk score (28.2 vs 28.9)."
+    },
+    {
+      "alternative_route_id": "Route_3",
+      "alternative_path": "A0 -> A1 -> B1 -> B2 -> C2",
+      "alternative_composite_cost": 0.6648,
+      "selected_composite_cost": 0.1001,
+      "cost_difference": -0.5647,
+      "delta_travel_time": -18.01,
+      "pct_travel_time_diff": -9.0,
+      "delta_congestion": -0.051,
+      "pct_congestion_diff": -14.6,
+      "delta_waiting_time": -99.0,
+      "pct_waiting_time_diff": -11.6,
+      "delta_kg_score": -3.1,
+      "pct_kg_score_diff": -9.9,
+      "comparative_summary": "Route_1 achieves a lower composite cost (0.100 vs 0.665, a 0.565 advantage). It saves 18.0s in travel time (9.0% faster). It avoids 99.0s of intersection queue delay (11.6% less waiting). It exhibits lower congestion index (0.298 vs 0.349). It incurs a lower Knowledge Graph situational risk score (28.2 vs 31.3)."
+    },
+    {
+      "alternative_route_id": "Route_4",
+      "alternative_path": "A0 -> B0 -> C0 -> C1 -> C2",
+      "alternative_composite_cost": 0.6661,
+      "selected_composite_cost": 0.1001,
+      "cost_difference": -0.566,
+      "delta_travel_time": -105.72,
+      "pct_travel_time_diff": -36.8,
+      "delta_congestion": 0.0099,
+      "pct_congestion_diff": 3.4,
+      "delta_waiting_time": -187.0,
+      "pct_waiting_time_diff": -19.9,
+      "delta_kg_score": -1.8,
+      "pct_kg_score_diff": -6.0,
+      "comparative_summary": "Route_1 achieves a lower composite cost (0.100 vs 0.666, a 0.566 advantage). It saves 105.7s in travel time (36.8% faster). It avoids 187.0s of intersection queue delay (19.9% less waiting). It incurs a lower Knowledge Graph situational risk score (28.2 vs 30.0)."
+    }
+  ],
+  "knowledge_graph_justification": "The Dynamic Knowledge Graph confirms that Route_1 maintains an overall situational risk score of 28.2. In contrast, alternative route Route_2 traverses segments (B0B1, B1B2) classified as active congestion hotspots in the graph. The Knowledge Graph also detects a WORSENING temporal congestion trend on B0B1, B1B2, signaling impending queue spillover along the alternative path.",
+  "natural_language_explanation": "Selected Route: Route_1 (A0 -> A1 -> A2 -> B2 -> C2)\n\nWhy this route was selected:\nThe route achieved the lowest overall composite cost (0.1001) among all evaluated candidate routes. Although Route_2 has the lowest raw travel time at 173.06 seconds (compared to Route_1 at 181.45 seconds), Route_1 was selected because the multi-objective optimization balances travel time, congestion, waiting time, and Knowledge Graph information rather than prioritizing travel time alone.\n\nFactor-wise contribution:\n- Travel Time: 0.0594 (59.4% of composite cost, raw: 181.45s, normalized: 0.1698) -- non-zero normalized contribution reflecting slight travel time trade-off.\n- Congestion: 0.0406 (40.6% of composite cost, raw index: 0.2977, normalized: 0.1626) -- non-zero normalized contribution reflecting path density.\n- Waiting Time: 0.0000 (0.0% of composite cost, raw delay: 753.0s, normalized: 0.0000) -- zero normalized contribution because Route_1 achieved the lowest waiting time among all evaluated candidates.\n- Knowledge Graph: 0.0000 (0.0% of composite cost, raw risk score: 28.2, normalized: 0.0000) -- zero normalized contribution because Route_1 achieved the lowest situational risk score among all evaluated candidates.\n\nComparison with alternative routes:\nCompared with Route_2 (which achieved the lowest raw travel time of 159.83s with a higher composite cost of 0.3946), Route_1 was preferred because it saves 98.0s of intersection waiting time (753.0s vs 851.0s) and operates with lower congestion (0.298 vs 0.319), successfully avoiding the central corridor bottleneck.\n\nKnowledge Graph justification:\nThe Dynamic Knowledge Graph confirms that Route_1 maintains an overall situational risk score of 28.2. In contrast, alternative route Route_2 traverses segments (B0B1, B1B2) classified as active congestion hotspots in the graph. The Knowledge Graph also detects a WORSENING temporal congestion trend on B0B1, B1B2, signaling impending queue spillover along the alternative path.\n\nFinal recommendation:\nRoute_1 is recommended based on the combined multi-objective evaluation of travel time, congestion, waiting time, and Knowledge Graph information."
+}

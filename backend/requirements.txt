@@ -1,0 +1,12 @@
+# Backend Dependencies (To be installed in upcoming phases)
+# fastapi
+# uvicorn[standard]
+# pydantic
+# traci
+# sumolib
+# torch
+# networkx
+# scikit-learn
+# pandas
+# numpy
+# sqlalchemy

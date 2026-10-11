@@ -1,0 +1,7 @@
+route_id,path,edges,travel_time_sec,congestion_index,waiting_time_sec,kg_score,norm_travel_time,norm_congestion,norm_waiting_time,norm_kg_score,composite_cost,rank,is_selected
+Route_1,A0 -> A1 -> A2 -> B2 -> C2,A0A1 -> A1A2 -> A2B2 -> B2C2,181.45,0.2977,753.0,28.2,0.1698,0.1626,0.0,0.0,0.1001,1,True
+Route_5,A0 -> B0 -> B1 -> C1 -> C2,A0B0 -> B0B1 -> B1C1 -> C1C2,222.05,0.2921,814.0,28.3,0.4886,0.0706,0.3262,0.0323,0.2604,2,False
+Route_2,A0 -> B0 -> B1 -> B2 -> C2,A0B0 -> B0B1 -> B1B2 -> B2C2,159.83,0.3191,851.0,30.7,0.0,0.514,0.5241,0.8065,0.3946,3,False
+Route_6,A0 -> A1 -> B1 -> C1 -> C2,A0A1 -> A1B1 -> B1C1 -> C1C2,261.67,0.3217,815.0,28.9,0.7997,0.5567,0.3316,0.2258,0.5305,4,False
+Route_3,A0 -> A1 -> B1 -> B2 -> C2,A0A1 -> A1B1 -> B1B2 -> B2C2,199.46,0.3487,852.0,31.3,0.3112,1.0,0.5294,1.0,0.6648,5,False
+Route_4,A0 -> B0 -> C0 -> C1 -> C2,A0B0 -> B0C0 -> C0C1 -> C1C2,287.17,0.2878,940.0,30.0,1.0,0.0,1.0,0.5806,0.6661,6,False

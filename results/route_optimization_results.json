@@ -1,0 +1,202 @@
+{
+  "origin": "A0",
+  "destination": "C2",
+  "weights_used": {
+    "w_travel_time": 0.35,
+    "w_congestion": 0.25,
+    "w_waiting_time": 0.2,
+    "w_kg_penalty": 0.2
+  },
+  "candidate_count": 6,
+  "candidates": [
+    {
+      "route_id": "Route_1",
+      "edges": [
+        "A0A1",
+        "A1A2",
+        "A2B2",
+        "B2C2"
+      ],
+      "junctions": [
+        "A0",
+        "A1",
+        "A2",
+        "B2",
+        "C2"
+      ],
+      "raw_travel_time": 181.45,
+      "raw_congestion": 0.2977,
+      "raw_waiting_time": 753.0,
+      "raw_kg_score": 28.2,
+      "norm_travel_time": 0.1698,
+      "norm_congestion": 0.1626,
+      "norm_waiting_time": 0.0,
+      "norm_kg_score": 0.0,
+      "composite_cost": 0.1001,
+      "rank": 1,
+      "is_selected": true
+    },
+    {
+      "route_id": "Route_5",
+      "edges": [
+        "A0B0",
+        "B0B1",
+        "B1C1",
+        "C1C2"
+      ],
+      "junctions": [
+        "A0",
+        "B0",
+        "B1",
+        "C1",
+        "C2"
+      ],
+      "raw_travel_time": 222.05,
+      "raw_congestion": 0.2921,
+      "raw_waiting_time": 814.0,
+      "raw_kg_score": 28.3,
+      "norm_travel_time": 0.4886,
+      "norm_congestion": 0.0706,
+      "norm_waiting_time": 0.3262,
+      "norm_kg_score": 0.0323,
+      "composite_cost": 0.2604,
+      "rank": 2,
+      "is_selected": false
+    },
+    {
+      "route_id": "Route_2",
+      "edges": [
+        "A0B0",
+        "B0B1",
+        "B1B2",
+        "B2C2"
+      ],
+      "junctions": [
+        "A0",
+        "B0",
+        "B1",
+        "B2",
+        "C2"
+      ],
+      "raw_travel_time": 159.83,
+      "raw_congestion": 0.3191,
+      "raw_waiting_time": 851.0,
+      "raw_kg_score": 30.7,
+      "norm_travel_time": 0.0,
+      "norm_congestion": 0.514,
+      "norm_waiting_time": 0.5241,
+      "norm_kg_score": 0.8065,
+      "composite_cost": 0.3946,
+      "rank": 3,
+      "is_selected": false
+    },
+    {
+      "route_id": "Route_6",
+      "edges": [
+        "A0A1",
+        "A1B1",
+        "B1C1",
+        "C1C2"
+      ],
+      "junctions": [
+        "A0",
+        "A1",
+        "B1",
+        "C1",
+        "C2"
+      ],
+      "raw_travel_time": 261.67,
+      "raw_congestion": 0.3217,
+      "raw_waiting_time": 815.0,
+      "raw_kg_score": 28.9,
+      "norm_travel_time": 0.7997,
+      "norm_congestion": 0.5567,
+      "norm_waiting_time": 0.3316,
+      "norm_kg_score": 0.2258,
+      "composite_cost": 0.5305,
+      "rank": 4,
+      "is_selected": false
+    },
+    {
+      "route_id": "Route_3",
+      "edges": [
+        "A0A1",
+        "A1B1",
+        "B1B2",
+        "B2C2"
+      ],
+      "junctions": [
+        "A0",
+        "A1",
+        "B1",
+        "B2",
+        "C2"
+      ],
+      "raw_travel_time": 199.46,
+      "raw_congestion": 0.3487,
+      "raw_waiting_time": 852.0,
+      "raw_kg_score": 31.3,
+      "norm_travel_time": 0.3112,
+      "norm_congestion": 1.0,
+      "norm_waiting_time": 0.5294,
+      "norm_kg_score": 1.0,
+      "composite_cost": 0.6648,
+      "rank": 5,
+      "is_selected": false
+    },
+    {
+      "route_id": "Route_4",
+      "edges": [
+        "A0B0",
+        "B0C0",
+        "C0C1",
+        "C1C2"
+      ],
+      "junctions": [
+        "A0",
+        "B0",
+        "C0",
+        "C1",
+        "C2"
+      ],
+      "raw_travel_time": 287.17,
+      "raw_congestion": 0.2878,
+      "raw_waiting_time": 940.0,
+      "raw_kg_score": 30.0,
+      "norm_travel_time": 1.0,
+      "norm_congestion": 0.0,
+      "norm_waiting_time": 1.0,
+      "norm_kg_score": 0.5806,
+      "composite_cost": 0.6661,
+      "rank": 6,
+      "is_selected": false
+    }
+  ],
+  "selected_route": {
+    "route_id": "Route_1",
+    "edges": [
+      "A0A1",
+      "A1A2",
+      "A2B2",
+      "B2C2"
+    ],
+    "junctions": [
+      "A0",
+      "A1",
+      "A2",
+      "B2",
+      "C2"
+    ],
+    "raw_travel_time": 181.45,
+    "raw_congestion": 0.2977,
+    "raw_waiting_time": 753.0,
+    "raw_kg_score": 28.2,
+    "norm_travel_time": 0.1698,
+    "norm_congestion": 0.1626,
+    "norm_waiting_time": 0.0,
+    "norm_kg_score": 0.0,
+    "composite_cost": 0.1001,
+    "rank": 1,
+    "is_selected": true
+  }
+}
